@@ -10,17 +10,20 @@ body {
 }
 
 main {
+    display: grid;
     grid-template-areas: "h h"
                          "n n"
                          "ar as"
                          "f f ";
     grid-template-columns: 4fr 1fr;
-    grid-template-rows: repeat(4, 1fr);
 }
 
 
 header {
     grid-area: h;
+    position: fixed;
+    top: 0px;
+    width: 100%;
     background-color: blue;
     text-align: center;
 }
