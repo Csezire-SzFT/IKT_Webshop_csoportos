@@ -13,9 +13,6 @@ body {
 
 
 header {
-  
-    position: fixed;
-    top: 0px;
     width: 100%;
     background-color: blue;
     text-align: center;
@@ -23,13 +20,14 @@ header {
 
 
 nav {
-
+    position: sticky;
+    top: 0px;
     background-color: lightblue;
     display: grid;
     color: darkblue;
 }
 
-ul {
+.menu {
     display: grid;
     grid-template-columns: repeat(3, auto);
     justify-content: left;    
@@ -50,22 +48,17 @@ li a {
 }
 
 
-
-
 article {
-
     background-color: green;
 }
 
 
 aside {
-
     background-color: lightgreen
 }
 
 
 footer {
-  
     background-color: blue;
 }
 
