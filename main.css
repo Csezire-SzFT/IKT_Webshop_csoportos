@@ -1,0 +1,43 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black
+}
+
+main {
+    grid-template-areas: "h h h"
+                         "n n n"
+                         "as ar as"
+                         "f f f";
+    grid-template-columns: 1fr 8fr 1fr;
+    grid-template-rows: repeat (3, auto);
+}
+
+
+header {
+    grid-area: h;
+}
+
+
+nav {
+    grid-area: n;
+}
+
+
+article {
+    grid-area: ar;
+}
+
+
+aside {
+    grid-area: as;
+}
+
+
+footer {
+    grid-area: f;
+}
