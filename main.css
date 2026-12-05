@@ -67,5 +67,6 @@ aside {
 footer {
   
     background-color: blue;
+    text-align: center; /*it was missing*/
 }
 
