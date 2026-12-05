@@ -10,12 +10,7 @@ body {
 }
 
 
-
-
 header {
-  
-    position: fixed;
-    top: 0px;
     width: 100%;
     background-color: blue;
     text-align: center;
@@ -23,17 +18,26 @@ header {
 
 
 nav {
-
+    position: sticky;
+    top: 0px;
     background-color: lightblue;
     display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
     color: darkblue;
 }
 
-ul {
+.menu {
     display: grid;
     grid-template-columns: repeat(3, auto);
     justify-content: left;    
 }
+
+.kosar {
+    justify-content: right;
+}
+
+
 
 li {
     border: 1px solid yellow;
@@ -50,22 +54,18 @@ li a {
 }
 
 
-
-
 article {
-
     background-color: green;
 }
 
 
 aside {
-
     background-color: lightgreen
 }
 
 
 footer {
-  
     background-color: blue;
+    text-align: center; /*it was missing*/
 }
 

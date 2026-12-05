@@ -1,5 +1,10 @@
-article h1 {
-    grid-area: 'ar_h1';
+article {
+    gap: 16px;
+    padding: 16px;
+}
+
+article p {
+    margin: 16px 0px 16px 0px;
 }
 
 aside {
@@ -10,10 +15,22 @@ aside {
                             "as_h2"
                             "as_tbl"
                             "as_but";
+    
+    margin: auto;
+    gap: 8px;
+    background-color: black;
+}
+
+div.bookdata {
+    padding-left: 16px;
+    padding-right: 16px;
+    display: grid;
+    grid-template-columns: auto;
 }
 
 aside img {
     grid-area: 'as_img';
+    padding: 16px;
 }
 
 aside h2 {
@@ -26,5 +43,11 @@ aside table {
 
 aside button {
     grid-area: 'as_but';
+    border: 1px solid yellow;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 5px 10px;
+    background: darkblue;
+    margin: auto;
 }
 
