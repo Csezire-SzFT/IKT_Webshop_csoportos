@@ -11,6 +11,11 @@ article {
     gap: 8px; 
 } 
 
+.imgp {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
 
 
 
