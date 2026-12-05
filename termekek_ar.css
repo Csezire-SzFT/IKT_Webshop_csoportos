@@ -11,9 +11,23 @@ article {
     gap: 8px; 
 } 
 
+img {
+    grid-area: img;
+}
+
+h2 {
+    grid-area: h2;
+}
+
+p {
+    grid-area: p;
+}
+
 .imgp {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    grid-template-areas: "img h2"
+    "img p";
 }
 
 
