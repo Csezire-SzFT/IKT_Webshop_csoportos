@@ -16,6 +16,10 @@ header {
     text-align: center;
 }
 
+header img {
+    height: 50px;
+    align-content: center;
+}
 
 nav {
     position: sticky;
