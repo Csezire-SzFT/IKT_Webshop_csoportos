@@ -1,0 +1,30 @@
+article h1 {
+    grid-area: 'ar_h1';
+}
+
+aside {
+    display: grid;
+    grid-area: 'as';
+    grid-template-columns: 1fr;
+    grid-template-areas:    "as_img"
+                            "as_h2"
+                            "as_tbl"
+                            "as_but";
+}
+
+aside img {
+    grid-area: 'as_img';
+}
+
+aside h2 {
+    grid-area: 'as_h2';
+}
+
+aside table {
+    grid-area: 'as_tbl';
+}
+
+aside button {
+    grid-area: 'as_but';
+}
+

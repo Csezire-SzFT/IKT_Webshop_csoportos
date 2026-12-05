@@ -15,8 +15,9 @@ article {
 
 
 
+/* ARTICLE ELEM RESZPONZÍV ELRENDEZÉSE */
 
-@media screen and (max-width:600px) { 
+@media screen and (max-width:850px) { 
     nav ul { 
         grid-template-columns: 1fr; 
     } 
