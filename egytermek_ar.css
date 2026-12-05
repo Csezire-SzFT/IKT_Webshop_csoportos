@@ -1,15 +1,10 @@
-article {
-    display: grid;
-    grid-template-columns: 1fr;
-
-}
-
 article h1 {
     grid-area: 'ar_h1';
 }
 
 aside {
     display: grid;
+    grid-area: 'as';
     grid-template-columns: 1fr;
     grid-template-areas:    "as_img"
                             "as_h2"
