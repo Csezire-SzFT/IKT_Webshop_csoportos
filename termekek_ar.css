@@ -1,6 +1,15 @@
-/* img {
+/* H1 FORMÁZÁSA */
+h1 {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 100px;
+}
+
+
+article img {
     width: 100%;
-} */
+} 
 
 /* 
 ARTICLE ELEM GRIDES ELRENDEZÉSE */
@@ -9,11 +18,15 @@ article {
     display: grid; 
     grid-template-columns: 1fr 1fr; 
     gap: 8px; 
+  
 } 
+
+
 
 .imgp {
     display: grid;
     grid-template-columns: 1fr 1fr;
+   
 }
 
 
