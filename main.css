@@ -9,35 +9,40 @@ body {
 }
 
 main {
-    grid-template-areas: "h h h"
-                         "n n n"
-                         "as ar as"
-                         "f f f";
-    grid-template-columns: 1fr 8fr 1fr;
-    grid-template-rows: repeat (3, auto);
+    grid-template-areas: "h h"
+                         "n n"
+                         "ar as"
+                         "f f ";
+    grid-template-columns: 4fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
 }
 
 
 header {
     grid-area: h;
+    background-color: blue;
 }
 
 
 nav {
     grid-area: n;
+    background-color: lightblue;
 }
 
 
 article {
     grid-area: ar;
+    background-color: green;
 }
 
 
 aside {
     grid-area: as;
+    background-color: lightgreen
 }
 
 
 footer {
     grid-area: f;
+    background-color: blue;
 }
