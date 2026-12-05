@@ -10,8 +10,6 @@ body {
 }
 
 
-
-
 header {
     width: 100%;
     background-color: blue;
@@ -24,6 +22,8 @@ nav {
     top: 0px;
     background-color: lightblue;
     display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
     color: darkblue;
 }
 
@@ -32,6 +32,12 @@ nav {
     grid-template-columns: repeat(3, auto);
     justify-content: left;    
 }
+
+.kosar {
+    justify-content: right;
+}
+
+
 
 li {
     border: 1px solid yellow;
