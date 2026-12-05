@@ -12,10 +12,14 @@ body {
 
 header {
     width: 100%;
-    background-color: blue;
+    background-color: #010927;
     text-align: center;
 }
 
+header img {
+    height: 50px;
+    align-content: center;
+}
 
 nav {
     position: sticky;
