@@ -1,0 +1,35 @@
+header { 
+    grid-area: h 
+} 
+
+
+nav { 
+    grid-area: n 
+} 
+
+ 
+article { 
+    grid-area: ar 
+} 
+
+
+footer { 
+    grid-area: f 
+} 
+
+@media screen and (max-width:600px) { 
+    nav ul { 
+        grid-template-columns: 1fr; 
+    } 
+
+
+    main { 
+        grid-template-columns: 1fr; 
+        grid-template-areas: "h" 
+        "n" 
+        "ar" 
+        "f"; 
+    } 
+
+
+} 
