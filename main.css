@@ -2,6 +2,7 @@
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
+    color: yellow;
 }
 
 body {
@@ -9,25 +10,53 @@ body {
 }
 
 main {
+    display: grid;
     grid-template-areas: "h h"
                          "n n"
                          "ar as"
                          "f f ";
     grid-template-columns: 4fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
 }
 
 
 header {
     grid-area: h;
+    position: fixed;
+    top: 0px;
+    width: 100%;
     background-color: blue;
+    text-align: center;
 }
 
 
 nav {
     grid-area: n;
     background-color: lightblue;
+    display: grid;
+    color: darkblue;
 }
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: left;    
+}
+
+li {
+    border: 1px solid yellow;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 5px 10px;
+    background: darkblue;
+    list-style-type: none;
+}
+
+li a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
 
 
 article {
@@ -46,3 +75,4 @@ footer {
     grid-area: f;
     background-color: blue;
 }
+

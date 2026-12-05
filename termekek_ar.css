@@ -1,3 +1,19 @@
+/* img {
+    width: 100%;
+} */
+
+/* 
+ARTICLE ELEM GRIDES ELRENDEZÉSE */
+
+article { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 8px; 
+} 
+
+
+/* RESZPONZIVITÁST ÁLLÍTOK */
+
 header { 
     grid-area: h 
 } 
